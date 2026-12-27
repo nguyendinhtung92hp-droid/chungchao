@@ -1,0 +1,17 @@
+{
+  "dinhtung": {
+    "salt": "f78df10f6003ddf7955e4256ac1e8b2c",
+    "hash": "e99029a2248b0e372c7f5af39fea5b9b07e4e93ef7cbbb9fdbfd39dc8c95c19b",
+    "han": ""
+  },
+  "nguyentung": {
+    "salt": "65bba3992bdbfc562c73153f96af68ca",
+    "hash": "fcfc9f2dafe85ef0f73b4de4969d4fd0362ae4e0da5cfe94136b5622fe4b582e",
+    "han": ""
+  },
+  "thoichanlinh": {
+    "salt": "3c2a8db28bafd55f671455c77b647ed4",
+    "hash": "252771adf8f979813ed3cae9a5153d7a36d76dd15240615cfc5d74de158c2b21",
+    "han": ""
+  }
+}
